@@ -1,0 +1,47 @@
+h1{
+    color:blue;
+}
+
+
+#container{
+  
+    border-style: solid;
+    width:500px;
+    height:130px;   
+    margin:200px;
+    position: relative;
+}
+
+#shield {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    width: 50px;
+    height: 80px;
+    z-index: 2;
+    pointer-events: none; /* So it doesn't block clicks */
+}
+
+#black{
+    background-color: rgba(0, 0, 0, 0.6);   /* black with 60% opacity */
+    width: 500px;
+    height: 20px;
+    padding-bottom:20px ;
+}
+
+#red{
+    margin-top: 1%;
+   background-color: rgba(255, 0, 0, 0.6); /* red with 60% opacity */
+    width: 500px;
+    height: 20px;
+    padding-bottom:20px ;
+}
+
+#green{
+    margin-top: 1%;
+    background-color: rgba(0, 128, 0, 0.6); /* green with 60% opacity */
+    width: 500px;
+    height: 20px;
+    padding-bottom:20px ;
+}
